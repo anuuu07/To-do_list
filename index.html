@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>🌸 Focus Hub 💼</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>🌸 FOCUS HUB 💼</h1>
+  <nav>
+    <a href="#">🏠 Home</a>
+    <a href="#">📝 Task</a>
+  </nav>
+</header>
+
+<div class="welcome-box">
+  <div class="welcome-content">
+    <div class="welcome-text">
+      <h2>👋 Welcome!</h2>
+      <p>Let’s focus your energy into meaningful action and turn your goals into daily wins with calm and clarity.</p>
+      <p class="quote">✨ “Focus creates freedom.” ✨</p>
+      <button onclick="openPopup()">🚀 Start Managing Tasks</button>
+    </div>
+    <div class="welcome-image">
+      <img src="to do.png" alt="focus image"/>
+    </div>
+  </div>
+</div>
+
+<div class="popup" id="popup">
+  <div class="popup-content">
+    <h2>🪐 THE TASK BOARD</h2> 
+
+    <div class="cards-container">
+      <div class="panel">
+        <h3>📅 Today’s Overview</h3>
+        <p>✅ Tasks Done: <strong id="doneCount">0</strong><br>
+        🕐 In Progress: <strong id="progressCount">0</strong><br>
+        ⏳ Pending: <strong id="pendingCount">0</strong><br>
+        ⚡ Productivity Score: <strong id="prodScore">0%</strong></p>
+      </div>
+
+      <div class="panel">
+        <h3>🔥 Task Streak</h3>
+        <p>You’ve completed tasks for <strong id="streakDays">0</strong> days in a row! 💪<br>Keep the streak alive 🚀</p>
+      </div>
+
+      <div class="panel">
+        <h3>🌞 Motivation Meter</h3>
+        <div class="meter"><div class="fill" id="motivationFill" style="width: 0%;">0%</div></div>
+        <p>Energy levels: Great! Stay hydrated 💧</p>
+      </div>
+
+      <div class="panel">
+        <h3>🗓 Upcoming Tasks</h3>
+        <ul>
+          <li>📘 Finish reading chapter 3</li>
+          <li>💼 Prepare presentation slides</li>
+          <li>🧠 Revise Psychology notes</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="task-input">
+      <input type="text" id="taskInput" placeholder="✍ Enter your task..." />
+      <select id="prioritySelect">
+        <option>Low</option>
+        <option>Medium</option>
+        <option>High</option>
+      </select>
+      <button onclick="addTask()">➕ Add</button>
+    </div>
+
+    <table id="taskTable">
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>📝 Task </th>
+          <th>🚦 Status </th>
+          <th>Priority</th>
+          <th>⚙ Actions</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+
+    <button class="close-btn" onclick="closePopup()">⬅ Back</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
